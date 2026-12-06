@@ -1,0 +1,47 @@
+print("━━━ College Average Calculator ━━━")
+
+while True:
+    try:
+        subjects = int(input("Enter the number of subjects: "))
+        if subjects > 0:
+            break
+        print("Please enter at least 1 subject.")
+    except ValueError:
+        print("Invalid input. Please enter a whole number.")
+
+total_grade = 0.0
+
+for i in range(subjects):
+    while True:
+        try:
+            grade = float(input(f"Enter the grade for subject {i + 1}: "))
+            if 1.0 <= grade <= 5.0:
+                break
+            print("Grade must be between 1.0 and 5.0.")
+        except ValueError:
+            print("Invalid input. Please enter a number.")
+    total_grade += grade
+
+average = total_grade / subjects
+print()
+print(f"Your average grade is: {average:.2f}")
+
+if average <= 1.49:
+    remark = "Excellent"
+elif average <= 1.99:
+    remark = "Very Good"
+elif average <= 2.49:
+    remark = "Good"
+elif average <= 2.99:
+    remark = "Satisfactory"
+elif average <= 3.0:
+    remark = "Passing"
+elif average < 4.0:
+    remark = "Conditional"
+elif average < 5.0:
+    remark = "Failure"
+else:
+    remark = "meh -.-"
+
+print(f"Remark: {remark}")
+print()
