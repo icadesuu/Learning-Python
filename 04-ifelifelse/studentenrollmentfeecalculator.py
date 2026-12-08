@@ -1,13 +1,13 @@
 print("━━━ Student Enrollment Fee Calculator ━━━")
 
-# Asks input for name with validation.
+# Use while True to ask for input for name with validation.
 while True:
     name = input("Enter student name: ").strip()
     if name and name.replace(" ", "").isalpha():
         break
     print("Name must contain letters and spaces only, and cannot be blank.")
 
-# Asks input for age with validation. (Age must be between 15 and 60)
+# Use while True to ask for input for age with validation. (Age must be between 15 and 60)
 while True:
     try:
         age = int(input("Enter age: "))
@@ -17,7 +17,7 @@ while True:
     except ValueError:
         print("Invalid input. Please enter a whole number.")
 
-# Asks input for units with validation. (Units must be between 1 and 30)
+# Use while True to ask for input for units with validation. (Units must be between 1 and 30)
 while True:
     try:
         units = int(input("Enter number of units: "))
@@ -27,7 +27,7 @@ while True:
     except ValueError:
         print("Invalid input. Please enter a whole number.")
 
-# Asks input for average grade with validation. (Average grade must be between 1.0 and 5.0)
+# Use while True to ask for input for average grade with validation. (Average grade must be between 1.0 and 5.0)
 while True:
     try:
         average_grade = float(input("Enter average grade (1.0-5.0): "))
@@ -37,7 +37,7 @@ while True:
     except ValueError:
         print("Invalid input. Please enter a number.")
 
-# Asks input for scholar status with validation. (Answer must be 'yes' or 'no')
+# Use while True to ask for input for scholar status with validation. (Answer must be 'yes' or 'no')
 while True:
     answer = input("Is the student a scholar? (yes/no): ").strip().lower()
     if answer in ("yes", "no"):
@@ -45,7 +45,7 @@ while True:
         break
     print("Please type 'yes' or 'no'.")
 
-# Computation of units, discount, total, and monthly payment.
+# Use if elif else to compute the units, discount, total, and monthly payment.
 subtotal = units * 1500 + 3500
 
 if average_grade <= 1.25:
@@ -64,7 +64,7 @@ discount = subtotal * discount_rate / 100
 total = subtotal - discount
 monthly = round(total / 4, 2)
 
-# Computes the student's standing based on average grade.
+# Use if elif else to compute the student's standing based on average grade.
 if average_grade <= 1.75:
     standing = "President's Lister"
 elif average_grade <= 3.0:
