@@ -10,7 +10,7 @@ movie = input("Enter the number of the movie you want to watch: ")
 tickets = int(input("Enter the number of tickets you want to purchase: "))
 age = int(input("Enter your age: "))
 
-if age <= 5:
+if age <= 4:
     ticket_price = 0
 elif age >= 5 and age <= 12:
     ticket_price = 150
@@ -23,18 +23,15 @@ student = input("Are you a student? (yes/no): ").strip().lower()
 
 if student == "yes":
     ticket_price = 220
-else:
-    ticket_price = ticket_price
 
-day = input("Enter what day you want to watch the movie (e.g. Monday, Tuesday, etc.): ")
+day = input("Enter what day you want to watch the movie (e.g. Monday, Tuesday, etc.): ").strip().lower()
 
-if day == "Wednesday":
-    ticket_price = ticket_price - 50
-elif day == "Saturday" or day == "Sunday":
+if day == "wednesday":
+    if ticket_price > 0:
+        ticket_price = ticket_price - 50
+elif day == "saturday" or day == "sunday":
     if age >= 13 and age <= 59:
         ticket_price = ticket_price - 40
-else:
-    ticket_price = ticket_price
 
 print()
 print (f"Age: {age}")
