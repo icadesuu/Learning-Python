@@ -121,11 +121,109 @@ else:
 # Or - one of them is True
 # Not - True becomes False, False becomes True
 
-# AND Table
-# True and False - True
-# True and False - True
-# True and False - True
-# True and False - True
+# AND
+# True and True - True
+# True and False - False
+# False and True - False
+# False and False - False
+
+# not True and True - False
+# not True and False - False
+# not False and True - True
+# not False and False - False
+
+# True and not True - False
+# True and not False - True
+# False and not True - False
+# False and not False - False
+
+# not True and not True - False
+# not True and not False - False
+# not False and not True - False
+# not False and not False - True
+
+# not (True and True) - False
+# not (True and False) - True
+# not (False and True) - True
+# not (False and False) - True
+
+# OR
+# True or True - True
+# True or False - True
+# False or True - True
+# False or False - False
+
+# not True or True - True
+# not True or False - False
+# not False or True - True
+# not False or False - True
+
+# True or not True - True
+# True or not False - True
+# False or not True - False
+# False or not False - True
+
+# not True or not True - False
+# not True or not False - True
+# not False or not True - True
+# not False or not False - True
+
+# not (True or True) - False
+# not (True or False) - False
+# not (False or True) - False
+# not (False or False) - True
+
+# MIXED: A and B or C
+# True and True or True - True
+# True and True or False - True
+# True and False or True - True
+# True and False or False - False
+# False and True or True - True
+# False and True or False - False
+# False and False or True - True
+# False and False or False - False
+
+# MIXED: A or B and C
+# True or True and True - True
+# True or True and False - True
+# True or False and True - True
+# True or False and False - True
+# False or True and True - True
+# False or True and False - False
+# False or False and True - False
+# False or False and False - False
+
+# MIXED: (A or B) and C
+# (True or True) and True - True
+# (True or True) and False - False
+# (True or False) and True - True
+# (True or False) and False - False
+# (False or True) and True - True
+# (False or True) and False - False
+# (False or False) and True - False
+# (False or False) and False - False
+
+# MIXED: not A and B or C
+# not True and True or True - True
+# not True and True or False - False
+# not True and False or True - True
+# not True and False or False - False
+# not False and True or True - True
+# not False and True or False - True
+# not False and False or True - True
+# not False and False or False - False
+
+# MIXED: not A or B and C
+# not True or True and True - True
+# not True or True and False - False
+# not True or False and True - False
+# not True or False and False - False
+# not False or True and True - True
+# not False or True and False - True
+# not False or False and True - True
+# not False or False and False - True
+
+
 
 
 
