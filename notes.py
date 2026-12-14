@@ -183,7 +183,7 @@ else:
 # False and False or True - True
 # False and False or False - False
 
-# MIXED: A or B and C
+# MIXED: A or B and C                   # AND first then OR
 # True or True and True - True
 # True or True and False - True
 # True or False and True - True
@@ -193,7 +193,7 @@ else:
 # False or False and True - False
 # False or False and False - False
 
-# MIXED: (A or B) and C
+# MIXED: (A or B) and C                 # variables in the parentheses first
 # (True or True) and True - True
 # (True or True) and False - False
 # (True or False) and True - True
@@ -223,10 +223,7 @@ else:
 # not False or False and True - True
 # not False or False and False - True
 
-
-
-
-
 # ──── Conditional Expressions ──── 
-
-
+age = 22
+status = "Adult" if age >= 18 else "Minor"
+print(status)  # Adult
