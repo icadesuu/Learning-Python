@@ -227,3 +227,7 @@ else:
 age = 22
 status = "Adult" if age >= 18 else "Minor"
 print(status)  # Adult
+
+average = 95
+honor = "Highest Honor" if average >= 90 else "No Honor"
+print(honor)
