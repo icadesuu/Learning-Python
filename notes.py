@@ -89,12 +89,44 @@ bool(0)                         # float to bool Output: False
 bool([])                        # float to bool Output: False
 
 # ──── Concatenation ────
+# + Operator - for 2-3 strings
+first = "Hello"
+second = "World"
+result = first + " " + second           # "Hello World"
+
+# f string - for mixing variables
+name = "Alex"
+age = 25
+result = f"{name} is {age} years old."  # "Alex is 25 years old."
+
+# .join method - for lists and loops
+words = ["Python", "is", "cool"]
+result = " ".join(words)                # "Python is cool"
 
 
 # ──── If Else Elif Statements ────
+age = 22
 
+if age < 13:
+    print("Child")
+elif age < 20:
+    print("Teen")
+elif age < 60:
+    print("Adult")
+else:
+    print("Senior")
 
 # ──── Logical Operators ────
+# And - both True
+# Or - one of them is True
+# Not - True becomes False, False becomes True
+
+# AND Table
+# True and False - True
+# True and False - True
+# True and False - True
+# True and False - True
+
 
 
 # ──── Conditional Expressions ──── 
