@@ -1,47 +1,67 @@
-print("━━━ ShelfControl Sign up Form ━━━")
+print("━━━ Sign up Form ━━━")
 
-first_name = input("First Name: ")
-if len(first_name) > 15:
-    print("Your first name can't be more than 15 characters.") 
-elif not first_name.find(" ") == -1:
-    print("Your first name can't contain spaces")
+while True:
+    first_name = input("First Name: ").strip()
+    if first_name == "":
+        print("Your first name can't be empty.")
+    elif len(first_name) > 20:
+        print("Your first name can't be more than 20 characters.")
+    elif " " in first_name:
+        print("Your first name can't contain spaces.")
+    else:
+        break
 
-last_name = input("Last Name: ")
-if len(last_name) > 15:
-    print("Your last name can't be more than 15 characters.") 
-elif not last_name.find(" ") == -1:
-    print("Your last name can't contain spaces")
- 
-username = input("Username: ")
+while True:
+    last_name = input("Last Name: ").strip()
+    if last_name == "":
+        print("Your last name can't be empty.")
+    elif len(last_name) > 30:
+        print("Your last name can't be more than 30 characters.")
+    elif " " in last_name:
+        print("Your last name can't contain spaces.")
+    else:
+        break
 
-if len(username) > 12:
-    print("Your username can't be more than 12 characters.")
-elif len(username) < 5:
-    print("Your username should be 5 characters or more.")
-elif not username.find(" ") == -1:
-    print("Your username can't contain spaces")
+while True:
+    username = input("Username: ").strip()
+    if len(username) > 30:
+        print("Your username can't be more than 30 characters.")
+    elif len(username) < 5:
+        print("Your username should be 5 characters or more.")
+    elif " " in username:
+        print("Your username can't contain spaces.")
+    else:
+        break
 
-email_address = input("Email address: ")
-if email_address.find("@gmail.com") == 1:
-    print("Your email address should end with @gmail.com")
-elif not email_address.find(" ") == -1:
-    print("Your email address can't contain spaces")
+while True:
+    email_address = input("Email address: ").strip().lower()
+    if " " in email_address:
+        print("Your email address can't contain spaces.")
+    elif not email_address.endswith(("@gmail.com", "@outlook.com", "@yahoo.com")):
+        print("Your email address should end with @gmail.com, @outlook.com, or @yahoo.com.")
+    else:
+        break
 
-password = input("Password: ")
-if len(password) < 8:
-    print("Your password should contain more than 8 characters.")
-elif password.find("[!,@,#,$,%,^,&,*,(,),{,}]"):
-    print("Your password should contain at least 1 special character.")
-elif password.find("[1,2,3,4,5,6,7,8,9,0]"):
-    print("Your password should contain at least one number.")
+while True:
+    password = input("Password: ")
+    if len(password) < 8:
+        print("Your password should contain at least 8 characters.")
+    elif not any(ch.isdigit() for ch in password):
+        print("Your password should contain at least one number.")
+    elif all(ch.isalnum() for ch in password):
+        print("Your password should contain at least 1 special character.")
+    else:
+        break
 
-terms_and_condtions = input("Do you agree to the Terms and Conditions? Y/N: ")
-if terms_and_condtions.strip == "n":
-    print("You need to agree with the Terms and Conditions.")
-elif not terms_and_condtions.find(" ") == -1:
-    print("Terms and Conditions shouldn't be empty.")
+while True:
+    terms_and_conditions = input("Do you agree to the Terms and Conditions? Y/N: ").strip().upper()
+    if terms_and_conditions == "Y":
+        break
+    elif terms_and_conditions == "N":
+        print("You need to agree with the Terms and Conditions.")
+    elif terms_and_conditions == "":
+        print("Terms and Conditions shouldn't be empty.")
+    else:
+        print("Please type Y or N.")
 
-else: 
-    print(f"Welcome, {username}! ")
-    print()
-
+print(f"Welcome, {username}!")
